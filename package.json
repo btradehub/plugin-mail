@@ -1,0 +1,8 @@
+{
+  "name": "mail",
+  "version": "1.0.0",
+  "description": "Send notifications using ntfy.sh",
+  "main": "src/index.js",
+  "author": "Burjuva TradeHub <contact@burjuva.dev>",
+  "license": "MIT"
+}

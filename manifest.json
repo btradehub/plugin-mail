@@ -1,0 +1,22 @@
+{
+  "name": "mail",
+  "version": "1.0.0",
+  "repository": "https://github.com/btradehub/plugin-mail",
+  "fullName": "Mailer",
+  "description": "Send email alerts from your strategy through Gmail, SendGrid, Mailgun, and other providers.",
+  "api": "1.0.0",
+  "namespace": "mail",
+  "type": "trader",
+  "permissions": {
+    "network": {
+      "origins": [
+        "https://gmail.googleapis.com",
+        "https://api.sendgrid.com",
+        "https://api.mailgun.net",
+        "https://api.postmarkapp.com",
+        "https://api.brevo.com"
+      ]
+    }
+  },
+  "tags": "communication,messaging,alerts"
+}
